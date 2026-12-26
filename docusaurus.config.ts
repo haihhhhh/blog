@@ -11,6 +11,6 @@ const config: Config = {
     footer: {style:'dark', links:[{title:'更多', items:[{label:'关于',to:'/about'}]}]}
   },
   presets: [['classic',{ blog:false, docs:{sidebarPath:'./sidebars.ts'}, theme:{customCss:'./src/css/custom.scss'} }]],
-  plugins: ['docusaurus-plugin-sass','@docusaurus/plugin-ideal-image',['./src/plugin/plugin-content-blog',{path:'blog'}]],
+  plugins: ['docusaurus-plugin-sass',['./src/plugin/plugin-content-blog',{path:'blog'}]],
 }
 export default config

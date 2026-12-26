@@ -5,7 +5,6 @@ import { BlogPost } from '@docusaurus/plugin-content-blog'
 import { usePluginData } from '@docusaurus/useGlobalData'
 import Translate from '@docusaurus/Translate'
 import Link from '@docusaurus/Link'
-import Image from '@theme/IdealImage'
 
 import styles from './styles.module.scss'
 import SectionTitle from '../SectionTitle'
@@ -34,7 +33,7 @@ export function BlogItem({ post }: { post: BlogPost }) {
     >
       {frontMatter.image && (
         <Link href={permalink} className={styles.image}>
-          <Image src={frontMatter.image!} alt={title} img={''} />
+          <img src={frontMatter.image} alt={title} loading="lazy" decoding="async" />
         </Link>
       )}
       <div className={'card__body'}>

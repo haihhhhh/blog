@@ -131,7 +131,7 @@ export default function Hero() {
       </div>
       <motion.div className={styles.background}>
         <Skills />
-        
+
         <Circle />
       </motion.div>
     </motion.div>

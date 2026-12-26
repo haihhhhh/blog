@@ -1,6 +1,5 @@
 import React, { memo } from 'react'
 import clsx from 'clsx'
-import Image from '@theme/IdealImage'
 import Link from '@docusaurus/Link'
 import Translate from '@docusaurus/Translate'
 import styles from './styles.module.css'
@@ -42,7 +41,7 @@ const ShowcaseCard = memo(({ project }: { project: Project }) => {
     <div key={project.title} className={clsx('card', styles.showcaseCard)}>
       {project.preview && (
         <div className={clsx('card__image', styles.showcaseCardImage)}>
-          <Image src={project.preview} alt={project.title} img={project.preview} />
+          <img src={project.preview} alt={project.title} loading="lazy" decoding="async" />
         </div>
       )}
       <div className="card__body">
