@@ -3,7 +3,7 @@ import { Variants, motion, useScroll, useTransform } from 'framer-motion' // Imp
 
 import Translate from '@docusaurus/Translate'
 
-import HeroMain from './img/hero_main.svg'
+import profile from '@site/data/profile.json'
 
 import styles from './styles.module.scss'
 // import SocialLinks from '@site/src/components/SocialLinks'
@@ -93,7 +93,7 @@ function Name() {
           e.currentTarget.style.setProperty('--mouse-y', `${bounding.y}px`)
         }}
       >
-        <Translate id="homepage.hero.name">老海</Translate>
+        <Translate id="homepage.hero.name">{profile.name}</Translate>
       </span>
       {/* <span className={styles.wave}>👋</span> */}
     </motion.div>
@@ -107,7 +107,7 @@ export default function Hero() {
         <Name />
         <motion.p custom={2} initial="hidden" animate="visible" variants={variants}>
           <Translate id="homepage.hero.text">
-            {`一个有着多年开发经验的软件工程师，在这里我会分享自己的感想以及工作中各类技术栈所遇到问题与解决方案，并希望我的经历对你有所帮助。`}
+            {profile.intro}
           </Translate>
         </motion.p>
         {/* <motion.div custom={3} initial="hidden" animate="visible" variants={variants}>
@@ -131,7 +131,7 @@ export default function Hero() {
       </div>
       <motion.div className={styles.background}>
         <Skills />
-        {/* <HeroMain /> */}
+        
         <Circle />
       </motion.div>
     </motion.div>

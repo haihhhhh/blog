@@ -25,7 +25,7 @@ export default function Comment(): JSX.Element {
   const giscus = { ...defaultConfig, ...themeConfig.giscus }
 
   if (!giscus.repo || !giscus.repoId || !giscus.categoryId) {
-    throw new Error('You must provide `repo`, `repoId`, and `categoryId` to `themeConfig.giscus`.')
+    return null
   }
 
   giscus.theme = useColorMode().colorMode === 'dark' ? giscus.darkTheme : giscus.theme

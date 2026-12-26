@@ -100,6 +100,7 @@ const Slider = ({ items }: { items: Project[] }) => {
 }
 
 export default function ProjectSection() {
+  if (!showProjects.length) return null
   return (
     <section className={clsx('container padding-vert--sm', styles.projectContainer)}>
       <SectionTitle icon={'ri:projector-line'} href={'/project'}>
